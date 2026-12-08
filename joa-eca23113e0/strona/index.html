@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Twoja strona: co dalej? | Panel JOA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#f8f7f1;--paper:#fff;--beige:#e7e1da;--sand:#d9d0c5;--ink:#060606;--soft:#272521;--muted:#6f675e;
+--done:#2f6b4f;--done-bg:#e4efe8;--now:#7a5210;--now-bg:#f5e8cf;--you:#7d2f2a;--you-bg:#f4e1de;
+--serif:"Cormorant Garamond",Georgia,serif;--sans:Montserrat,system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;margin:0}
+h1{font-size:clamp(44px,7vw,80px)} h1 em,h2 em{font-style:italic;color:var(--you)}
+h2{font-size:clamp(32px,4.6vw,48px)} h3{font-size:25px;line-height:1.2}
+p{margin:0 0 12px} a{color:inherit}
+.eyebrow{font-size:11.5px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.top{position:sticky;top:0;z-index:5;background:rgba(248,247,241,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--beige)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:58px}
+.logo{font-family:var(--serif);font-size:24px;letter-spacing:.2em;font-weight:600;text-decoration:none}
+.logo small{font-family:var(--sans);font-size:9.5px;letter-spacing:.3em;font-weight:500;margin-left:10px;color:var(--muted)}
+.top nav{display:flex;gap:20px;font-size:13px;font-weight:500}
+.top nav a{text-decoration:none;color:var(--soft)}
+.hero{padding:64px 0 48px}
+.hero .lead{font-size:18px;color:var(--soft);max-width:56ch;margin:22px 0 36px}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--ink);background:var(--paper)}
+.nums div{padding:22px 24px;border-right:1px solid var(--beige)}
+.nums div:last-child{border-right:0}
+.nums b{display:block;font-family:var(--serif);font-weight:500;font-size:56px;line-height:1}
+.nums span{font-size:14px;color:var(--muted)}
+.nums .g b{color:var(--done)} .nums .r b{color:var(--you)}
+section{padding:64px 0;border-top:1px solid var(--beige);scroll-margin-top:58px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:30px}
+.head p{max-width:46ch;margin:0;color:var(--muted)}
+.ok{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.ok li{padding:14px 0 14px 34px;border-bottom:1px solid var(--beige);position:relative;color:var(--soft)}
+.ok li::before{content:"";position:absolute;left:4px;top:20px;width:14px;height:7px;border-left:2px solid var(--done);border-bottom:2px solid var(--done);transform:rotate(-45deg)}
+details.g{border:1px solid var(--beige);background:var(--paper);margin-bottom:10px}
+details.g[open]{border-color:var(--ink)}
+details.g summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 22px;font-family:var(--serif);font-size:24px}
+details.g summary::-webkit-details-marker{display:none}
+details.g summary small{font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.04em;padding:5px 11px;border-radius:99px;background:var(--beige);color:var(--muted);white-space:nowrap}
+details.g summary small.u{background:var(--you-bg);color:var(--you)}
+details.g ol{margin:0;padding:0 22px 12px 22px;list-style:none}
+details.g li{display:grid;grid-template-columns:34px 1fr;gap:6px;padding:12px 0;border-top:1px solid var(--beige);font-size:15px;color:var(--soft)}
+details.g li b{font-family:var(--serif);font-weight:500;font-size:20px;color:var(--muted);line-height:1.2}
+details.g li span i{font-style:normal;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 14px/1 var(--sans);padding:15px 22px;border-radius:99px;border:1px solid var(--ink);background:var(--ink);color:var(--cream);cursor:pointer;text-decoration:none;transition:.2s}
+.btn:hover{background:var(--soft)} .btn.line{background:transparent;color:var(--ink)} .btn.line:hover{background:var(--ink);color:var(--cream)}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:22px}
+.said{font-size:13.5px;color:var(--done);font-weight:500;opacity:0;transition:.3s} .said.on{opacity:1}
+.opts{display:grid;gap:12px}
+.opt{display:grid;grid-template-columns:64px 1fr auto;gap:8px 20px;align-items:start;padding:24px 24px 22px;border:1px solid var(--beige);background:var(--paper);cursor:pointer;transition:border-color .2s,box-shadow .2s}
+.opt:hover{border-color:var(--sand)}
+.opt.on{border-color:var(--ink);box-shadow:inset 4px 0 0 var(--you)}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt .n{font-family:var(--serif);font-size:50px;line-height:.9;color:var(--sand)}
+.opt.on .n{color:var(--you)}
+.opt p{font-size:15px;color:var(--soft);margin:8px 0 0;max-width:62ch}
+.opt .cost{text-align:right;min-width:150px;max-width:230px}
+.opt .cost b{display:block;font-family:var(--serif);font-weight:500;font-size:24px;line-height:1.1}
+.opt .cost span{font-size:12.5px;color:var(--muted)}
+.opt .more{grid-column:2/-1;margin-top:6px}
+.opt .more a{font-size:14px;font-weight:600;text-underline-offset:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.box{border:1px solid var(--beige);background:var(--paper);padding:26px}
+.box h3{margin-bottom:12px}
+.box ul{margin:0;padding-left:18px;color:var(--soft);font-size:15px}
+.box li{margin-bottom:9px}
+.box.warn{border-color:var(--you)}
+.steps{counter-reset:s;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--ink);background:var(--paper)}
+.steps li{counter-increment:s;padding:26px;border-right:1px solid var(--beige);color:var(--soft);font-size:15px}
+.steps li:last-child{border-right:0}
+.steps li::before{content:"0" counter(s);display:block;font-family:var(--serif);font-size:50px;line-height:1;color:var(--sand);margin-bottom:12px}
+.steps li strong{display:block;font-family:var(--serif);font-weight:500;font-size:24px;line-height:1.2;color:var(--ink);margin-bottom:8px}
+.answer{background:var(--ink);color:var(--cream);border-top:0}
+.answer .eyebrow{color:rgba(248,247,241,.6)} .answer h2 em{color:#e8c9a0}
+.answer label{display:block;font-size:13px;color:rgba(248,247,241,.7);margin:22px 0 8px}
+.answer input[type=text]{width:100%;max-width:420px;padding:14px 16px;border:1px solid rgba(248,247,241,.35);background:transparent;color:var(--cream);font:400 16px var(--sans);border-radius:6px}
+.answer pre{white-space:pre-wrap;font:400 15px/1.6 var(--sans);background:rgba(248,247,241,.08);border:1px solid rgba(248,247,241,.2);padding:18px 20px;margin:22px 0 0;max-width:640px;border-radius:6px}
+.answer .btn{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.answer .said{color:#bfe3cd}
+footer{padding:28px 0 40px;font-size:13px;color:var(--muted)}
+@media (max-width:760px){
+  .hero{padding:44px 0 36px} section{padding:48px 0}
+  .nums,.ok,.two,.steps{grid-template-columns:1fr}
+  .nums div,.steps li{border-right:0;border-bottom:1px solid var(--beige)} .nums div:last-child,.steps li:last-child{border-bottom:0}
+  .opt{grid-template-columns:44px 1fr;padding:20px 18px}
+  .opt .n{font-size:38px}
+  .opt .cost{grid-column:2;text-align:left;margin-top:10px}
+  .opt .more{grid-column:2}
+  details.g summary{font-size:21px;padding:16px 18px} details.g ol{padding:0 18px 10px}
+  .top nav{display:none}
+}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap">
+  <a class="logo" href="../">JOA<small>PANEL</small></a>
+  <nav><a href="#lista">Lista poprawek</a><a href="#drogi">Trzy drogi</a><a href="#ms">Propozycja MS Studio</a><a href="#czy">Czy to zadziała?</a></nav>
+</div></div>
+
+<div class="wrap hero">
+  <span class="eyebrow">Twoja strona internetowa · stan na 8.12.2026</span>
+  <h1>Strona: <em>co dalej?</em></h1>
+  <p class="lead">Sprawdziłam joamedicalbeauty.ch po ostatnich poprawkach: 8 podstron, na komputerze i na telefonie. Obejrzałam też propozycję MS Studio. Poniżej masz wynik i trzy drogi do wyboru. Daj mi znać na WhatsAppie, którą wybierasz.</p>
+  <div class="nums">
+    <div class="g"><b>6</b><span>rzeczy jest już w porządku</span></div>
+    <div class="r"><b>9</b><span>punktów zostało do poprawy</span></div>
+    <div><b>3</b><span>drogi do wyboru</span></div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="head"><div><span class="eyebrow">Po ostatnich poprawkach</span><h2>Co już jest <em>dobrze</em></h2></div></div>
+    <ul class="ok">
+      <li>Google znów widzi stronę. Blokada, która ukrywała ją w wyszukiwarce, zniknęła ze wszystkich sprawdzonych podstron.</li>
+      <li>Przycisk na „Behandlungen”, który pokazywał błąd Treatwell, prowadzi teraz do Salonkee.</li>
+      <li>Zniknęło 7 ukrytych linków do Treatwell na dole strony.</li>
+      <li>Podstrona Mesoject mówi spójnie, że zabieg jest bez igieł. Wcześniej nagłówek mówił jedno, a opis przebiegu drugie.</li>
+      <li>Na Mesoject jest jedna liczba zabiegów w serii (4–8 co 1–2 tygodnie), a nie dwie różne.</li>
+      <li>Przycisk „Termin buchen” w nagłówku otwiera Salonkee po niemiecku na każdej podstronie.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="lista">
+  <div class="wrap">
+    <div class="head"><div><span class="eyebrow">Do poprawy</span><h2>Lista: <em>9 punktów</em></h2></div><p>Tylko to, co wpływa na rezerwacje, kontakt, szybkość strony i reklamy. Całą listę możesz jednym przyciskiem skopiować i wysłać Paulinie.</p></div>
+
+    <details class="g" open><summary>Rezerwacja, kontakt i szybkość <small class="u">8 punktów</small></summary><ol>
+      <li><b>1</b><span>„Jetzt beraten lassen” (góra strony głównej i „About”) otwiera Salonkee po angielsku. <i>Link powinien kończyć się na ?lang=de.</i></span></li>
+      <li><b>2</b><span>„Kostenlose beratung” na „Behandlungen” otwiera Salonkee po francusku („À partir de 0 CHF”), bo w linku nie ma ustawionego języka. Tak było u mnie i w teście z niemieckimi ustawieniami przeglądarki. <i>Ten sam link z ?lang=de na końcu.</i></span></li>
+      <li><b>3</b><span>W menu na komputerze „Hautanalyse LumiScan®” prowadzi do strony, której nie ma (błąd 404). <i>Dobry adres: /lumiscan-hautanalyse/.</i></span></li>
+      <li><b>4</b><span>Ikony Instagram, Facebook, WhatsApp i LinkedIn w menu nic nie robią. Na całej stronie nie ma działającego linku do WhatsAppa.</span></li>
+      <li><b>5</b><span>Numer telefonu w menu jest urwany: „+41 76 389 11”.</span></li>
+      <li><b>6</b><span>W stopce „Allgemeine Geschäftsbedingungen” otwiera politykę prywatności zamiast regulaminu.</span></li>
+      <li><b>7</b><span>W kodzie każdej podstrony jest ukryty stary nagłówek „HydraFacial® in Zürich” z przyciskiem do Treatwell. Odwiedzający go nie widzą, ale jest w kodzie jako główny nagłówek każdej podstrony, także „Mesotherapie” i „Kontakt”, więc Google może go brać za jej temat.</span></li>
+      <li><b>8</b><span>Trzy zdjęcia są bardzo ciężkie: fasada 26,7 MB (podpięta na każdej podstronie), zdjęcie na „Behandlungen” 13 MB, zdjęcie przy wpisie z bloga na stronie głównej 11,6 MB. U mnie strona ładuje się wolno nawet przy dobrym internecie, a część zdjęć w ogóle się nie otwierała. <i>Dobre zdjęcie na stronę waży ok. 0,3–0,5 MB.</i></span></li>
+    </ol></details>
+
+
+
+
+
+    <details class="g" open><summary>Reklamy <small>1 punkt</small></summary><ol>
+      <li><b>9</b><span>W kodzie strony nadal nie ma piksela Meta. Ten sam piksel jest już w Salonkee. Bez niego nie widać drogi klientki ze strony do rezerwacji.</span></li>
+    </ol></details>
+
+    <div class="row"><button class="btn" type="button" id="copyList">Skopiuj listę dla Pauliny</button><span class="said" id="saidList">Skopiowane. Wklej w wiadomości do Pauliny.</span></div>
+  </div>
+</section>
+
+<section id="drogi">
+  <div class="wrap">
+    <div class="head"><div><span class="eyebrow">Wybierz jedną</span><h2>Trzy <em>drogi</em></h2></div><p>Wybierz jedną i napisz mi na WhatsAppie.</p></div>
+    <div class="opts" id="opts">
+      <label class="opt"><input type="radio" name="o" value="Poprawiamy obecną stronę (9 punktów). Zapytam Paulinę, a jeśli nie będzie chciała, zrób to Ty"><div class="n">1</div><div><h3>Poprawiamy obecną stronę</h3><p>Wysyłasz listę Paulinie i ona ją robi. Jeśli nie będzie chciała, zrobię te 9 punktów sama, tak jak obiecałam. Potrzebuję wtedy dostępu do WordPressa.</p></div><div class="cost"><b>bez dopłaty</b><span>u mnie; z Pauliną wg Waszych ustaleń</span></div></label>
+      <label class="opt"><input type="radio" name="o" value="Biorę nową stronę od MS Studio (najpierw pytam o cenę i warunki)"><div class="n">2</div><div><h3>Nowa strona od MS Studio</h3><p>Wtedy poprawianie obecnej strony nie ma sensu, bo i tak zastąpi ją nowa. Zanim się zgodzisz, potrzebna jest cena i kilka poprawek w jego projekcie. Spisałam je niżej.</p></div><div class="cost"><b>cena nieznana</b><span>w propozycji jej nie ma</span></div><div class="more"><a href="#ms">Zobacz, co sprawdziłam w jego projekcie</a></div></label>
+      <label class="opt"><input type="radio" name="o" value="Chcę porównać: pokaż mi swój projekt nowej strony i cenę"><div class="n">3</div><div><h3>Nowa strona ode mnie</h3><p>Mogę przygotować dla Ciebie nową stronę dopasowaną do naszej kampanii: rezerwacja przez Salonkee, Twoje opinie, zdjęcia i nagrania z gabinetu. To osobne, płatne zlecenie. Projekt i cenę na piśmie pokażę Ci, gdy będziesz znała cenę MS Studio. Wtedy porównasz obie propozycje obok siebie.</p></div><div class="cost"><b>płatna</b><span>cena na piśmie razem z projektem</span></div></label>
+    </div>
+  </div>
+</section>
+
+<section id="ms">
+  <div class="wrap">
+    <div class="head"><div><span class="eyebrow">Propozycja MS Studio · Matt &amp; Partners</span><h2>Co w niej <em>sprawdziłam</em></h2></div><p>Obie wersje i podstrona z cennikiem, na komputerze i na telefonie (8.12.2026).</p></div>
+    <div class="two">
+      <div class="box"><h3>Co jest dobre</h3><ul>
+        <li>Wygląda profesjonalnie i spokojnie, są prawdziwe zdjęcia gabinetu.</li>
+        <li>Jego lista błędów obecnej strony zgadza się z moją.</li>
+        <li>Przy zabiegach są ceny i czas trwania.</li>
+        <li>Jest dojazd, parking, pytania i odpowiedzi oraz kroki pierwszej wizyty z LumiScan.</li>
+      </ul></div>
+      <div class="box warn"><h3>Co trzeba wyjaśnić lub poprawić</h3><ul>
+        <li><strong>Nie ma ceny ani warunków.</strong></li>
+        <li><strong>Wszystkie przyciski rezerwacji prowadzą do Treatwell</strong>, ani jeden do Salonkee. Nasze reklamy i piksel są ustawione na Salonkee.</li>
+        <li>Nie ma opinii, a masz 4,9 ze 132 ocen.</li>
+        <li>Telefon: w cenniku nazwy zabiegów łamią się w pół słowa („Oxy-gen”, „Der-mapla-ning”).</li>
+        <li>Telefon: pod otwartym menu prześwituje treść strony, a opis HydraFacial jest ucięty przez następną sekcję.</li>
+      </ul></div>
+    </div>
+    <div class="box" style="margin-top:16px"><h3>Pytania, które warto mu zadać przed decyzją</h3><ul id="qs">
+      <li>Ile wynosi cena całkowita i co dokładnie w nią wchodzi (liczba podstron, rundy poprawek, teksty, zdjęcia)?</li>
+      <li>Czy są koszty miesięczne po uruchomieniu strony?</li>
+      <li>Do kogo należą domena, hosting i dostępy do strony?</li>
+      <li>Co się dzieje i ile płacę, jeśli zrezygnuję w trakcie?</li>
+      <li>Czy wszystkie przyciski rezerwacji mogą prowadzić do Salonkee po niemiecku?</li>
+      <li>Czy na stronie będzie mój piksel Meta i Google Analytics?</li>
+      <li>Czy stare adresy podstron zostaną przekierowane na nowe, żeby nie stracić pozycji w Google?</li>
+    </ul><div class="row"><button class="btn line" type="button" id="copyQs">Skopiuj pytania</button><span class="said" id="saidQs">Skopiowane.</span></div></div>
+  </div>
+</section>
+
+<section id="czy">
+  <div class="wrap">
+    <div class="head"><div><span class="eyebrow">Twoje pytanie</span><h2>Czy nowa strona da <em>więcej rezerwacji?</em></h2></div><p>Odpowiadam wprost, bo pytałaś, co bym zrobiła na Twoim miejscu.</p></div>
+    <div class="two">
+      <div class="box"><h3>Co wiem</h3><ul>
+        <li>Twoje rolki przyciągają uwagę podobnie jak w innych kampaniach, które prowadzę: kliknięcia i oglądalność są na zbliżonym poziomie. Takie same teksty działają u moich klientek w Polsce i w Szwajcarii.</li>
+        <li>U Ciebie ludzie oglądają i klikają, ale nie rezerwują. Problem leży więc po kliknięciu albo w samym popycie.</li>
+        <li>Reklama od teraz prowadzi prosto do rezerwacji w Salonkee. Strona nie jest na drodze klientki z reklamy.</li>
+      </ul></div>
+      <div class="box warn"><h3>Czego jeszcze nie wiem</h3><ul>
+        <li>Czy nowa strona przełoży się na rezerwacje i w jakim stopniu. Nikt Ci tego uczciwie nie zagwarantuje, ani ja, ani MS Studio.</li>
+        <li>Czy powodem jest oferta, sama reklama, zmęczenie rynku w Zurychu czy po prostu mały popyt na ten zabieg. Na dziś mam za mało danych, żeby wskazać jedno.</li>
+        <li>Ile osób dochodzi do strony rezerwacji i w którym miejscu rezygnuje. To pokaże pomiar w Salonkee po starcie nowej kampanii. Przy starcie sprawdzam, czy działa poprawnie.</li>
+      </ul></div>
+    </div>
+    <div class="box" style="margin-top:16px"><h3>Co z tego wynika</h3><ul>
+      <li><strong>Strona pomaga tam, gdzie da się coś naprawić:</strong> szybkość, rezerwacja po niemiecku w jednym miejscu, opinie i ceny na widoku. Pracuje dla osób, które szukają Cię w Google, sprawdzają Cię po obejrzeniu reklamy albo przychodzą z polecenia.</li>
+      <li><strong>Strona nie stworzy popytu i nie zmieni oferty.</strong> Jeśli przyczyna leży tam, nowa strona tego nie odwróci.</li>
+      <li><strong>Dlatego 9 poprawek z listy warto zrobić od razu</strong>, bo są tanie i na pewno nie zaszkodzą. Z dużym wydatkiem na nową stronę poczekałabym około dwóch tygodni, aż nowa kampania pokaże, gdzie klientki odpadają.</li>
+    </ul></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="head"><div><span class="eyebrow">Moja rada</span><h2>Co bym zrobiła <em>na Twoim miejscu</em></h2></div></div>
+    <ol class="steps">
+      <li><strong>Najpierw 9 poprawek</strong>Niezależnie od reszty. Dziś część przycisków otwiera rezerwację po angielsku albo po francusku, a strona ładuje się wolno nawet przy dobrym internecie.</li>
+      <li><strong>Zapytaj MS Studio o cenę</strong>Bez ceny i warunków na piśmie nie da się niczego porównać. Pytania masz wyżej.</li>
+      <li><strong>Z dużą decyzją poczekaj na liczby</strong>Po około dwóch tygodniach nowej kampanii zobaczymy, gdzie klientki odpadają. Wtedy wybierzesz: poprawiamy obecną stronę do końca albo robisz nową. Nie ma sensu płacić za jedno i drugie.</li>
+    </ol>
+  </div>
+</section>
+
+<footer><div class="wrap">Panel JOA Medical Beauty · strona przygotowana 8.12.2026 przez Konstancję Martynowską</div></footer>
+
+<script>
+const $=s=>document.querySelector(s);
+const copy=(t,el)=>{const done=()=>{el.classList.add('on');setTimeout(()=>el.classList.remove('on'),3500)};
+  if(navigator.clipboard&&isSecureContext){navigator.clipboard.writeText(t).then(done)}else{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();done()}};
+// lista dla Pauliny
+$('#copyList').addEventListener('click',()=>{
+  let t='Lista poprawek strony joamedicalbeauty.ch (stan na 8.12.2026)\n';
+  document.querySelectorAll('details.g').forEach(d=>{t+='\n'+d.querySelector('summary').childNodes[0].textContent.trim().toUpperCase()+'\n';
+    d.querySelectorAll('li').forEach(li=>{t+=li.querySelector('b').textContent+'. '+li.querySelector('span').textContent.trim()+'\n'})});
+  t+='\nLinki: Salonkee po niemiecku https://salonkee.ch/salon/joa-medical-beauty?lang=de · WhatsApp https://wa.me/41763891121 · piksel Meta ID 873694511453465 (plus dopisek w polityce prywatności).';
+  copy(t,$('#saidList'))});
+$('#copyQs').addEventListener('click',()=>copy([...document.querySelectorAll('#qs li')].map((l,i)=>(i+1)+'. '+l.textContent).join('\n'),$('#saidQs')));
+// zaznaczenie wybranej drogi
+document.querySelectorAll('.opt').forEach(o=>o.addEventListener('change',()=>document.querySelectorAll('.opt').forEach(x=>x.classList.toggle('on',x.querySelector('input').checked))));
+</script>
+</body>
+</html>
